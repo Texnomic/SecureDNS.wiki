@@ -180,7 +180,7 @@ SecureDNS Terminal Edition specific options.
 
 ***
 
-### Proxy Responsibility Chain **(Advanced)**
+### Proxy Responsibility Chain
 SecureDNS Composable Pipeline of Middlewares handling each DNS Query Message.
 
 | Object      | Default Value | Description                       |
