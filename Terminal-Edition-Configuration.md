@@ -112,3 +112,50 @@ SecureDNS built-in DNS-Over-TLS Protocol module.
     "PublicKey": null
   }
 ```
+
+***
+
+### FilterLists Middleware
+SecureDNS built-in [FilterLists](https://filterlists.com/) Integration Middleware.
+
+| Object | Default Value | Description             |
+|--------|---------------|-------------------------|
+| IDs    | 10, 685       | Array of FilterList IDs |
+
+| `Notes`                                                                               |
+|--------------------------------------------------------------------------------------|
+| SecureDNS Only Supports `Host-File` Syntax Lists.                                    |
+| SecureDNS Supports `Hot-Reload` Feature on this Section.                             |
+
+```json
+  "FilterLists Middleware": {
+    "IDs": [
+      10,
+      685
+    ]
+  }
+```
+
+***
+
+### HostTable Middleware
+SecureDNS built-in `Host-Table` (aka `Hosts-File`) Middleware.
+
+| Object     | Default Value | Description                                   |
+|------------|---------------|-----------------------------------------------|
+| TimeToLive | 30            | TTL in Seconds of A Record                    |
+| HostTable  | Objects       | Array of FQDN & IPv4 Address KeyPaire Objects |
+
+| `Note`                                                                               |
+|--------------------------------------------------------------------------------------|
+| SecureDNS Supports `Hot-Reload` Feature on this Section.                             |
+
+```json
+  "HostTable Middleware": {
+    "TimeToLive": 30,
+    "HostTable": {
+      "dns.google": "8.8.8.8",
+      "one.one.one.one": "1.1.1.1"
+    }
+  }
+```
