@@ -3,7 +3,7 @@ SecureDNS aims to implement **All Secure DNS Protocols** regardless of being sta
 
 ## Protocols
 - [x] [DNS Over Blockchain (ENS)](https://ens.domains/)
-- [x] [DNS Over Blockchain (HandShake)](https://handshake.org/)
+- [ ] [DNS Over Blockchain (HandShake)](https://handshake.org/)
 - [x] [DNS Over UDP](https://tools.ietf.org/html/rfc1035)
 - [ ] [DNS Over TCP](https://tools.ietf.org/html/rfc1035)
 - [x] [DNS Over TLS](https://tools.ietf.org/html/rfc7858)
