@@ -24,7 +24,7 @@ Support for Seq comes from [Serilog](https://serilog.net/)'s [Seq Sink](https://
 
 | `Note`                                                                         |
 |------------------------------------------------------------------------------------|
-| Check this [Wiki Page](https://github.com/Texnomic/SecureDNS/wiki/Datalust's-Seq) For Detailed Seq Installation Instructions. |
+| Check Seq Installation [Wiki Page](https://github.com/Texnomic/SecureDNS/wiki/Datalust's-Seq-Installation) For Detailed Instructions. |
 
 ```json
 "Serilog": {
