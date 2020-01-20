@@ -67,7 +67,7 @@ name_servers="127.0.0.1"
 ## Option 3: Shell - dhcpcd
 
 dhcpcd may try to overwrite your resolv.conf with whatever nameservers are
-advertised by your router (usually your ISP's nameservers). To prevent this,
+advertised by your router (usually your ISP's Name-Servers). To prevent this,
 `/etc/dhcpcd.conf` must be modified:
 
 ``` sh
@@ -102,12 +102,4 @@ option under the `[main]` section, resulting in a configuration like:
 ``` conf
 [main]
 dns=none
-```
-
-Note that NetworkManager will also [check][nm-1] [connectivity][nm-2] by
-resolving a domain. This can cause issues with hnsd. Disable with:
-
-``` conf
-[connectivity]
-interval=604800
 ```
