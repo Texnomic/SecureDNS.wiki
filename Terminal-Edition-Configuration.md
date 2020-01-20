@@ -8,13 +8,10 @@ The following Sections applies to `AppSettings.json` file bundled with SecureDNS
 2. [Proxy Server](#Proxy-Server)
 3. [DNS-Over-HTTPs Protocol](#DNS-Over-HTTPs-Protocol)
 4. [DNS-Over-TLS Protocol](#DNS-Over-TLS-Protocol)
-5. [Platforms](#Platforms)
-6. [Chips](#Chips)
-7. [Launch](#Launch)
-8. [Technology](#Technology)
-9. [Dependencies](#Dependencies)
-10. [Donations](#Donations)
-11. [Supported-By](#Supported-By)
+5. [FilterLists Middleware](#FilterLists-Middleware)
+6. [HostTable Middleware](#HostTable-Middleware)
+7. [Terminal Options](#Terminal-Options)
+8. [Proxy Responsibility Chain](#Proxy-Responsibility-Chain)
 
 ***
 
@@ -157,5 +154,49 @@ SecureDNS built-in `Host-Table` (aka `Hosts-File`) Middleware.
       "dns.google": "8.8.8.8",
       "one.one.one.one": "1.1.1.1"
     }
+  }
+```
+
+***
+
+### Terminal Options
+SecureDNS Terminal Edition specific options.
+
+| Object   | Default Value | Description                                  |
+|----------|---------------|----------------------------------------------|
+| Mode     | CLI           | Operating Mode. Options: `CLI`, `GUI` or `Daemon`. |
+| Protocol | HTTPs         | Secure DNS Protocol. Options: `TLS`, `HTTPs`     |
+
+| `Note`                                                                               |
+|--------------------------------------------------------------------------------------|
+| `Daemon` Mode Enables Supports for Both `Windows Service` & `Linux Daemon` depending on OS automatic detection. |
+
+```json
+  "Terminal Options": {
+    "Mode": "CLI",
+    "Protocol": "HTTPs"
+  }
+```
+
+***
+
+### Proxy Responsibility Chain **(Advanced)**
+SecureDNS Composable Pipeline of Middlewares handling each DNS Query Message.
+
+| Object      | Default Value | Description                       |
+|-------------|---------------|-----------------------------------|
+| Middlewares | Object        | Sorted Array of Middleware Names. |
+
+| `Note`                                                                               |
+|--------------------------------------------------------------------------------------|
+| Middlewares **Must Be** sorted according to `Priority` & `Chain-Breaking` properties. |
+
+```json
+ "Proxy Responsibility Chain": {
+    "Middlewares": [
+      "HostTableMiddleware",
+      "FilterListsMiddleware",
+      "ResolverMiddleware"
+    ]
   }
 ```
