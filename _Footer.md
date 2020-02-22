@@ -1,0 +1,1 @@
+Texnomic SecureDNS © 2020
