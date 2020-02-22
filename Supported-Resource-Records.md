@@ -60,3 +60,11 @@ SecureDNS aims to support **All Resource Records** regardless of being deprecate
 | `SMIMEA` | `53` | `No` |  S/MIME Certificate Association  |
 | `HIP` | `55` | `No` |  Host Identity Protocol  |
 | `NINFO` | `56` | `Yes` |  Host Information  |
+| `RKEY` | `57` | `No` |  N/A  |
+| `XXXXX` | `000` | `No` |  N/A  |
+| `XXXXX` | `000` | `No` |  N/A  |
+| `XXXXX` | `000` | `No` |  N/A  |
+| `XXXXX` | `000` | `No` |  N/A  |
+| `XXXXX` | `000` | `No` |  N/A  |
+| `XXXXX` | `000` | `No` |  N/A  |
+| `XXXXX` | `000` | `No` |  N/A  |
