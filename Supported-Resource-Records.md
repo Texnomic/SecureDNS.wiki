@@ -61,10 +61,25 @@ SecureDNS aims to support **All Resource Records** regardless of being deprecate
 | `HIP` | `55` | `No` |  Host Identity Protocol  |
 | `NINFO` | `56` | `Yes` |  Host Information  |
 | `RKEY` | `57` | `No` |  N/A  |
-| `XXXXX` | `000` | `No` |  N/A  |
-| `XXXXX` | `000` | `No` |  N/A  |
-| `XXXXX` | `000` | `No` |  N/A  |
-| `XXXXX` | `000` | `No` |  N/A  |
-| `XXXXX` | `000` | `No` |  N/A  |
-| `XXXXX` | `000` | `No` |  N/A  |
-| `XXXXX` | `000` | `No` |  N/A  |
+| `CDS` | `59` | `No` |  Child DS  |
+| `CDNSKEY` | `60` | `No` |  N/A  |
+| `OPENPGPKEY` | `61` | `No` |  OpenPGP Public Key  |
+| `SPF` | `99` | `No` |  N/A  |
+| `UINFO` | `100` | `No` |  N/A  |
+| `UID` | `101` | `No` |  N/A  |
+| `GID` | `102` | `No` |  N/A  |
+| `UNSPEC` | `103` | `No` |  N/A  |
+| `TKEY` | `249` | `No` |  Transaction Key  |
+| `TSIG` | `250` | `No` |  Transaction Signature  |
+| `IXFR` | `251` | `No` |  Incremental Zone Transfer  |
+| `AXFR` | `252` | `No` |  Authoritative Zone Transfer  |
+| `MAILB` | `253` | `No` |  N/A  |
+| `MAILA` | `254` | `No` |  N/A  |
+| `ANY` | `255` | `No` |  All Cached Records  |
+| `URI` | `256` | `No` |  Uniform Resource Identifier  |
+| `CAA` | `257` | `No` |  Certification Authority Authorization  |
+| `AVC` | `258` | `No` |  Application Visibility and Control  |
+| `DOA` | `259` | `No` |  Digital Object Architecture  |
+| `AMTRELAY` | `260` | `No` |  Automatic Multicast Tunneling Relay  |
+| `TA` | `32768` | `No` |  DNSSEC Trust Authorities  |
+| `DLV` | `32769` | `No` |  DNSSEC Lookaside Validation  |
