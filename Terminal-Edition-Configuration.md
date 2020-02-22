@@ -6,12 +6,14 @@ The following Sections applies to `AppSettings.json` file bundled with SecureDNS
 ## Table Of Sections
 1. [Seq](#Seq)
 2. [Proxy Server](#Proxy-Server)
-3. [DNS-Over-HTTPs Protocol](#DNS-Over-HTTPs-Protocol)
-4. [DNS-Over-TLS Protocol](#DNS-Over-TLS-Protocol)
-5. [FilterLists Middleware](#FilterLists-Middleware)
-6. [HostTable Middleware](#HostTable-Middleware)
-7. [Terminal Options](#Terminal-Options)
-8. [Proxy Responsibility Chain](#Proxy-Responsibility-Chain)
+3. [DNSCrypt Protocol](#DNSCrypt-Protocol)
+4. [Ethereum Name Service Protocol](#Ethereum-Name-Service-Protocol)
+5. [DNS-Over-HTTPs Protocol](#DNS-Over-HTTPs-Protocol)
+6. [DNS-Over-TLS Protocol](#DNS-Over-TLS-Protocol)
+7. [FilterLists Middleware](#FilterLists-Middleware)
+8. [HostTable Middleware](#HostTable-Middleware)
+9. [Terminal Options](#Terminal-Options)
+10. [Proxy Responsibility Chain](#Proxy-Responsibility-Chain)
 
 ***
 
@@ -55,6 +57,42 @@ SecureDNS built-in `DoU` to `DoH` or `DoT` Proxy Server.
     "Address": "127.0.0.1",
     "Port": 53,
     "Threads": 8
+  }
+```
+
+***
+
+### DNSCrypt Protocol
+SecureDNS built-in DNSCrypt Protocol module.
+
+| Object         | Default Value       | Description                                                  |
+|----------------|---------------------|--------------------------------------------------------------|
+| Stamp          | sdns://AQYAAAAAAAAADTkuOS45LjEwOjg0NDMgZ8hHuMh1jNEgJFVDvnVnRt803x2EwAuMRwNo34Idhj4ZMi5kbnNjcnlwdC1jZXJ0LnF1YWQ5Lm5ldA | DNSCrypt Stamp                                 |
+| Timeout        | 2000                | Number of Miliseconds Before DNS Resolution Failure          |
+
+| `Note`                                                                               |
+|--------------------------------------------------------------------------------------|
+| DNS Stamp must be DNSCrypt Stamp. |
+
+```json
+  "DNSCrypt Protocol": {
+    "Stamp": "sdns://AQYAAAAAAAAADTkuOS45LjEwOjg0NDMgZ8hHuMh1jNEgJFVDvnVnRt803x2EwAuMRwNo34Idhj4ZMi5kbnNjcnlwdC1jZXJ0LnF1YWQ5Lm5ldA",
+    "Timeout": 2000
+  }
+```
+
+***
+
+### Ethereum Name Service Protocol
+SecureDNS built-in Ethereum Name Service Protocol module.
+
+| Object         | Default Value               | Description                                                  |
+|----------------|-----------------------------|--------------------------------------------------------------|
+| Web3           | https://cloudflare-eth.com/ | Ethereum Web3 Uri EndPoint                                   |
+
+```json
+  "ENS Protocol": {
+    "Web3": "https://cloudflare-eth.com/"
   }
 ```
 
