@@ -47,3 +47,9 @@ SecureDNS aims to support **All Resource Records** regardless of being deprecate
 | `SINK` | `40` | `No` |  Kitchen Sink  |
 | `OPT` | `41` | `Yes` |  Option  |
 | `APL` | `42` | `No` |  Address Prefix List  |
+| `DS` | `43` | `No` |  Delegation Signer  |
+| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
+| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
+| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
+| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
+| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
