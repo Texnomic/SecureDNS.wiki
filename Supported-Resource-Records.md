@@ -4,82 +4,82 @@ This is a list of all Record Types aka Resource Records (RRs) which are permissi
 SecureDNS aims to support **All Resource Records** regardless of being deprecated or not. Accordingly, this table shows the up-to-date status of supported RRs in the latest `master` branch.
 
 ## Records
-| Type | Code | Supported | Description | 
-| :---: | :---: | :---:  | :--- |
-| `A` | `1` | `Yes` | IPv4 Address |
-| `NS` | `2` | `Yes` | Authoritative Name Server |
-| `MD` | `3` | `Yes` | Mail Destination |
-| `MF` | `4` | `Yes` | Mail Forwarder  |
-| `CNAME` | `5` | `Yes` | Canonical Name for An Alias |
-| `SOA` | `6` | `Yes` | Marks The Start of A Zone of Authority |
-| `MB` | `7` | `Yes` | Mailbox Domain  |
-| `MG` | `8` | `Yes` | Mail Group Member  |
-| `MR` | `9` | `Yes` | Mail Rename Domain Name  |
-| `NULL` | `10` | `Yes` | RFC 1035 |
-| `WKS` | `11` | `Yes` | A Well Known Service Description  |
-| `PTR` | `12` | `Yes` | Pointer Record  |
-| `HINFO` | `13` | `Yes` | Host Information Resource Record  |
-| `MX` | `15` | `Yes` | Mail Exchange  |
-| `TXT` | `16` | `Yes` | Text Record  |
-| `RP` | `17` | `No` | Responsible Person  |
-| `AFSDB` | `18` | `No` | AFS Database Record  |
-| `X25` | `19` | `No` | Public Switched Data Network (PSDN) Address Number |
-| `ISDN` | `20` | `No` | Integrated Services Digital Network (ISDN) Telephone Number |
-| `RT` | `21` | `No` | Route Through  |
-| `NSAP` | `22` | `No` | Network Service Access Point (NSAP) Address  |
-| `NSAP_PTR` | `23` | `No` | Network Service Access Point (NSAP) Pointer  |
-| `SIG` | `24` | `No` | Signature Record  |
-| `Key` | `25` | `No` | Key Record  |
-| `PX` | `26` | `No` | MIXER Conformant Global Address Mapping  |
-| `GPOS` | `27` | `No` | Geographical Position  |
-| `AAAA` | `28` | `Yes` | IPv6 Address  |
-| `LOC` | `29` | `Yes` | Location Record  |
-| `NXT` | `30` | `No` | RFC 3755  |
-| `EID` | `31` | `No` | Endpoint Identifier  |
-| `NIMLOC` | `32` | `No` | Nimrod Locator  |
-| `SRV` | `33` | `Yes` |  Service Locator  |
-| `ATMA` | `34` | `No` |  Asynchronous Transfer Mode Address  |
-| `NAPTR` | `35` | `Yes` |  Naming Authority Pointer  |
-| `KX` | `36` | `No` |  Key Exchanger  |
-| `CERT` | `37` | `No` |  Certificate Record  |
-| `A6` | `38` | `No` |  Service Locator  |
-| `DNAME` | `39` | `No` |  Non-Terminal DNS Name Redirection  |
-| `SINK` | `40` | `No` |  Kitchen Sink  |
-| `OPT` | `41` | `Yes` |  Option  |
-| `APL` | `42` | `No` |  Address Prefix List  |
-| `DS` | `43` | `No` |  Delegation Signer  |
-| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
-| `IPSECKEY` | `45` | `No` |  IPsec Key  |
-| `RRSIG` | `46` | `Yes` |  DNSSEC Signature  |
-| `NSEC` | `47` | `Yes` |  Next Secure Record  |
-| `DNSKEY` | `48` | `Yes` |  DNS Key  |
-| `DHCID` | `49` | `No` |  DHCP Identifier  |
-| `NSEC3` | `50` | `No` |  Next Secure Record Version 3  |
-| `NSEC3PARAM` | `51` | `No` |  NSEC3 Parameters  |
-| `TLSA` | `52` | `No` |  TLSA Certificate Association  |
-| `SMIMEA` | `53` | `No` |  S/MIME Certificate Association  |
-| `HIP` | `55` | `No` |  Host Identity Protocol  |
-| `NINFO` | `56` | `Yes` |  Host Information  |
-| `RKEY` | `57` | `No` |  N/A  |
-| `CDS` | `59` | `No` |  Child DS  |
-| `CDNSKEY` | `60` | `No` |  N/A  |
-| `OPENPGPKEY` | `61` | `No` |  OpenPGP Public Key  |
-| `SPF` | `99` | `No` |  N/A  |
-| `UINFO` | `100` | `No` |  N/A  |
-| `UID` | `101` | `No` |  N/A  |
-| `GID` | `102` | `No` |  N/A  |
-| `UNSPEC` | `103` | `No` |  N/A  |
-| `TKEY` | `249` | `No` |  Transaction Key  |
-| `TSIG` | `250` | `No` |  Transaction Signature  |
-| `IXFR` | `251` | `No` |  Incremental Zone Transfer  |
-| `AXFR` | `252` | `No` |  Authoritative Zone Transfer  |
-| `MAILB` | `253` | `No` |  N/A  |
-| `MAILA` | `254` | `No` |  N/A  |
-| `ANY` | `255` | `No` |  All Cached Records  |
-| `URI` | `256` | `No` |  Uniform Resource Identifier  |
-| `CAA` | `257` | `No` |  Certification Authority Authorization  |
-| `AVC` | `258` | `No` |  Application Visibility and Control  |
-| `DOA` | `259` | `No` |  Digital Object Architecture  |
-| `AMTRELAY` | `260` | `No` |  Automatic Multicast Tunneling Relay  |
-| `TA` | `32768` | `No` |  DNSSEC Trust Authorities  |
-| `DLV` | `32769` | `No` |  DNSSEC Lookaside Validation  |
+| Code  | Type       | Supported | Description                                                 |
+|-------|------------|-----------|-------------------------------------------------------------|
+| 1     | A          | Yes       | IPv4 Address                                                |
+| 2     | NS         | Yes       | Authoritative Name Server                                   |
+| 3     | MD         | Yes       | Mail Destination                                            |
+| 4     | MF         | Yes       | Mail Forwarder                                              |
+| 5     | CNAME      | Yes       | Canonical Name for An Alias                                 |
+| 6     | SOA        | Yes       | Marks The Start of A Zone of Authority                      |
+| 7     | MB         | Yes       | Mailbox Domain                                              |
+| 8     | MG         | Yes       | Mail Group Member                                           |
+| 9     | MR         | Yes       | Mail Rename Domain Name                                     |
+| 10    | NULL       | Yes       | RFC 1035                                                    |
+| 11    | WKS        | Yes       | A Well Known Service Description                            |
+| 12    | PTR        | Yes       | Pointer Record                                              |
+| 13    | HINFO      | Yes       | Host Information Resource Record                            |
+| 15    | MX         | Yes       | Mail Exchange                                               |
+| 16    | TXT        | Yes       | Text Record                                                 |
+| 17    | RP         | No        | Responsible Person                                          |
+| 18    | AFSDB      | No        | AFS Database Record                                         |
+| 19    | X25        | No        | Public Switched Data Network (PSDN) Address Number          |
+| 20    | ISDN       | No        | Integrated Services Digital Network (ISDN) Telephone Number |
+| 21    | RT         | No        | Route Through                                               |
+| 22    | NSAP       | No        | Network Service Access Point (NSAP) Address                 |
+| 23    | NSAP_PTR   | No        | Network Service Access Point (NSAP) Pointer                 |
+| 24    | SIG        | No        | Signature Record                                            |
+| 25    | Key        | No        | Key Record                                                  |
+| 26    | PX         | No        | MIXER Conformant Global Address Mapping                     |
+| 27    | GPOS       | No        | Geographical Position                                       |
+| 28    | AAAA       | Yes       | IPv6 Address                                                |
+| 29    | LOC        | Yes       | Location Record                                             |
+| 30    | NXT        | No        | RFC 3755                                                    |
+| 31    | EID        | No        | Endpoint Identifier                                         |
+| 32    | NIMLOC     | No        | Nimrod Locator                                              |
+| 33    | SRV        | Yes       | Service Locator                                             |
+| 34    | ATMA       | No        | Asynchronous Transfer Mode Address                          |
+| 35    | NAPTR      | Yes       | Naming Authority Pointer                                    |
+| 36    | KX         | No        | Key Exchanger                                               |
+| 37    | CERT       | No        | Certificate Record                                          |
+| 38    | A6         | No        | Service Locator                                             |
+| 39    | DNAME      | No        | Non-Terminal DNS Name Redirection                           |
+| 40    | SINK       | No        | Kitchen Sink                                                |
+| 41    | OPT        | Yes       | Option                                                      |
+| 42    | APL        | No        | Address Prefix List                                         |
+| 43    | DS         | No        | Delegation Signer                                           |
+| 44    | SSHFP      | No        | SSH Public Key Fingerprint                                  |
+| 45    | IPSECKEY   | No        | IPsec Key                                                   |
+| 46    | RRSIG      | Yes       | DNSSEC Signature                                            |
+| 47    | NSEC       | Yes       | Next Secure Record                                          |
+| 48    | DNSKEY     | Yes       | DNS Key                                                     |
+| 49    | DHCID      | No        | DHCP Identifier                                             |
+| 50    | NSEC3      | No        | Next Secure Record Version 3                                |
+| 51    | NSEC3PARAM | No        | NSEC3 Parameters                                            |
+| 52    | TLSA       | No        | TLSA Certificate Association                                |
+| 53    | SMIMEA     | No        | S/MIME Certificate Association                              |
+| 55    | HIP        | No        | Host Identity Protocol                                      |
+| 56    | NINFO      | Yes       | Host Information                                            |
+| 57    | RKEY       | No        | N/A                                                         |
+| 59    | CDS        | No        | Child DS                                                    |
+| 60    | CDNSKEY    | No        | N/A                                                         |
+| 61    | OPENPGPKEY | No        | OpenPGP Public Key                                          |
+| 99    | SPF        | No        | N/A                                                         |
+| 100   | UINFO      | No        | N/A                                                         |
+| 101   | UID        | No        | N/A                                                         |
+| 102   | GID        | No        | N/A                                                         |
+| 103   | UNSPEC     | No        | N/A                                                         |
+| 249   | TKEY       | No        | Transaction Key                                             |
+| 250   | TSIG       | No        | Transaction Signature                                       |
+| 251   | IXFR       | No        | Incremental Zone Transfer                                   |
+| 252   | AXFR       | No        | Authoritative Zone Transfer                                 |
+| 253   | MAILB      | No        | N/A                                                         |
+| 254   | MAILA      | No        | N/A                                                         |
+| 255   | ANY        | No        | All Cached Records                                          |
+| 256   | URI        | No        | Uniform Resource Identifier                                 |
+| 257   | CAA        | No        | Certification Authority Authorization                       |
+| 258   | AVC        | No        | Application Visibility and Control                          |
+| 259   | DOA        | No        | Digital Object Architecture                                 |
+| 260   | AMTRELAY   | No        | Automatic Multicast Tunneling Relay                         |
+| 32768 | TA         | No        | DNSSEC Trust Authorities                                    |
+| 32769 | DLV        | No        | DNSSEC Lookaside Validation                                 |
