@@ -49,7 +49,14 @@ SecureDNS aims to support **All Resource Records** regardless of being deprecate
 | `APL` | `42` | `No` |  Address Prefix List  |
 | `DS` | `43` | `No` |  Delegation Signer  |
 | `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
-| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
-| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
-| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
-| `SSHFP` | `44` | `No` |  SSH Public Key Fingerprint  |
+| `IPSECKEY` | `45` | `No` |  IPsec Key  |
+| `RRSIG` | `46` | `Yes` |  DNSSEC Signature  |
+| `NSEC` | `47` | `Yes` |  Next Secure Record  |
+| `DNSKEY` | `48` | `Yes` |  DNS Key  |
+| `DHCID` | `49` | `No` |  DHCP Identifier  |
+| `NSEC3` | `50` | `No` |  Next Secure Record Version 3  |
+| `NSEC3PARAM` | `51` | `No` |  NSEC3 Parameters  |
+| `TLSA` | `52` | `No` |  TLSA Certificate Association  |
+| `SMIMEA` | `53` | `No` |  S/MIME Certificate Association  |
+| `HIP` | `55` | `No` |  Host Identity Protocol  |
+| `NINFO` | `56` | `Yes` |  Host Information  |
