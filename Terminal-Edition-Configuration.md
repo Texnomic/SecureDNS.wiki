@@ -52,6 +52,10 @@ SecureDNS built-in `DoU` to `DoH` or `DoT` Proxy Server.
 | Port    | 53                | UDP Lisenter Binded Port            |
 | Threads | Logical CPU Count | Number of Concurrent Server Threads |
 
+| `Note`                                                                               |
+|--------------------------------------------------------------------------------------|
+| Removing `Threads` Property will trigger `Default Value` which is Number of Logical CPU Cores. |
+
 ```json
   "Proxy Server": {
     "Address": "127.0.0.1",
@@ -203,7 +207,7 @@ SecureDNS Terminal Edition specific options.
 | Object   | Default Value | Description                                  |
 |----------|---------------|----------------------------------------------|
 | Mode     | CLI           | Operating Mode. Options: `CLI`, `GUI` or `Daemon`. |
-| Protocol | HTTPs         | Secure DNS Protocol. Options: `TLS`, `HTTPs`     |
+| Protocol | DNSCrypt      | Secure DNS Protocol. Options: `TLS`, `HTTPs`, `DNSCrypt`     |
 
 | `Note`                                                                               |
 |--------------------------------------------------------------------------------------|
@@ -212,7 +216,7 @@ SecureDNS Terminal Edition specific options.
 ```json
   "Terminal Options": {
     "Mode": "CLI",
-    "Protocol": "HTTPs"
+    "Protocol": "DNSCrypt"
   }
 ```
 
@@ -234,6 +238,7 @@ SecureDNS Composable Pipeline of Middlewares handling each DNS Query Message.
     "Middlewares": [
       "HostTableMiddleware",
       "FilterListsMiddleware",
+      "ENSMiddleware",
       "ResolverMiddleware"
     ]
   }
