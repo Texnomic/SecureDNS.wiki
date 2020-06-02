@@ -1,5 +1,5 @@
 # Introduction
-The following Sections applies to `AppSettings.json` file bundled with SecureDNS **Terminal Edition** releases started from **v0.2 Alpha** (*aka Alpha 2*).
+The following Sections applies to `AppSettings.json` file bundled with SecureDNS **Terminal Edition** releases started from **v0.2 Alpha**.
 
 ***
 
