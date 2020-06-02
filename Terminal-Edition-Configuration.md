@@ -7,26 +7,27 @@ The following Sections applies to `AppSettings.json` file bundled with SecureDNS
 1. [Seq](#Seq)
 2. [Proxy Server](#Proxy-Server)
 3. [DNSCrypt Protocol](#DNSCrypt-Protocol)
-4. [Ethereum Name Service Protocol](#Ethereum-Name-Service-Protocol)
-5. [DNS-Over-HTTPs Protocol](#DNS-Over-HTTPs-Protocol)
-6. [DNS-Over-TLS Protocol](#DNS-Over-TLS-Protocol)
-7. [FilterLists Middleware](#FilterLists-Middleware)
-8. [HostTable Middleware](#HostTable-Middleware)
-9. [Terminal Options](#Terminal-Options)
-10. [Proxy Responsibility Chain](#Proxy-Responsibility-Chain)
+4. [DNS-Over-HTTPs Protocol](#DNS-Over-HTTPs-Protocol)
+5. [DNS-Over-TLS Protocol](#DNS-Over-TLS-Protocol)
+6. [DNS-Over-UDP Protocol](#DNS-Over-UDP-Protocol)
+7. [Ethereum Name Service Protocol](#Ethereum-Name-Service-Protocol)
+8. [FilterLists Middleware](#FilterLists-Middleware)
+9. [HostTable Middleware](#HostTable-Middleware)
+10. [Terminal Options](#Terminal-Options)
+11. [Proxy Responsibility Chain](#Proxy-Responsibility-Chain)
 
 ***
 
 ### Seq
 Support for Seq comes from [Serilog](https://serilog.net/)'s [Seq Sink](https://github.com/serilog/serilog-sinks-seq). Accordingly, under `Serilog`'s `WriteTo` object you can find `Seq`'s `Args` of `serverUrl`:
 
-| Object    | Default Value         | Description              |
-|-----------|-----------------------|--------------------------|
-| serverUrl | http://127.0.0.1:5341 | Seq Server HTTP EndPoint |
-
 | `Note`                                                                         |
 |------------------------------------------------------------------------------------|
 | Check Seq Installation [Wiki Page](https://github.com/Texnomic/SecureDNS/wiki/Datalust's-Seq-Installation) For Detailed Instructions. |
+
+| Object    | Default Value         | Description              |
+|-----------|-----------------------|--------------------------|
+| serverUrl | http://127.0.0.1:5341 | Seq Server HTTP EndPoint |
 
 ```json
 "Serilog": {
@@ -37,6 +38,17 @@ Support for Seq comes from [Serilog](https://serilog.net/)'s [Seq Sink](https://
           "serverUrl": "http://127.0.0.1:5341",
           "compact": true
         }
+      }
+    ]
+```
+
+Support for [Serilog](https://serilog.net/)'s [Console Sink](https://github.com/serilog/serilog-sinks-console). Accordingly, under `Serilog`'s `WriteTo` object you can find sink `Name` of `Console`:
+
+```json
+"Serilog": {
+    "WriteTo": [
+      {
+        "Name": "Console"
       }
     ]
 ```
@@ -54,7 +66,7 @@ SecureDNS built-in `DoU` to `DoH` or `DoT` Proxy Server.
 
 | `Note`                                                                               |
 |--------------------------------------------------------------------------------------|
-| Removing `Threads` Property will trigger `Default Value` which is Number of Logical CPU Cores. |
+| Removing `Threads` Property will trigger `Default Value` which is Number of Logical CPU Cores detected in Runtime. |
 
 ```json
   "Proxy Server": {
@@ -82,21 +94,6 @@ SecureDNS built-in DNSCrypt Protocol module.
   "DNSCrypt Protocol": {
     "Stamp": "sdns://AQYAAAAAAAAADTkuOS45LjEwOjg0NDMgZ8hHuMh1jNEgJFVDvnVnRt803x2EwAuMRwNo34Idhj4ZMi5kbnNjcnlwdC1jZXJ0LnF1YWQ5Lm5ldA",
     "Timeout": 2000
-  }
-```
-
-***
-
-### Ethereum Name Service Protocol
-SecureDNS built-in Ethereum Name Service Protocol module.
-
-| Object         | Default Value               | Description                                                  |
-|----------------|-----------------------------|--------------------------------------------------------------|
-| Web3           | https://cloudflare-eth.com/ | Ethereum Web3 Uri EndPoint                                   |
-
-```json
-  "ENS Protocol": {
-    "Web3": "https://cloudflare-eth.com/"
   }
 ```
 
@@ -149,6 +146,44 @@ SecureDNS built-in DNS-Over-TLS Protocol module.
     "Port": 853,
     "Timeout": 2000,
     "PublicKey": null
+  }
+```
+
+***
+
+### DNS-Over-UDP Protocol
+SecureDNS built-in DNS-Over-UDP Protocol module.
+
+| Object    | Default Value | Description                                         |
+|-----------|---------------|-----------------------------------------------------|
+| Host      | 1.1.1.1       | Public Resolver IP Address                          |
+| Port      | 53            | DoU Port                                            |
+| Timeout   | 2000          | Number of Miliseconds Before DNS Resolution Failure |
+
+| `Note`                                                                               |
+|--------------------------------------------------------------------------------------|
+| SecureDNS Supports `Hot-Reload` Feature on this Section.                             |
+
+```json
+  "UDP Protocol": {
+    "Host": "1.1.1.1",
+    "Port": 53,
+    "Timeout": 2000
+  }
+```
+
+***
+
+### Ethereum Name Service Protocol
+SecureDNS built-in Ethereum Name Service Protocol module.
+
+| Object         | Default Value               | Description                                                  |
+|----------------|-----------------------------|--------------------------------------------------------------|
+| Web3           | https://cloudflare-eth.com/ | Ethereum Web3 Uri EndPoint                                   |
+
+```json
+  "ENS Protocol": {
+    "Web3": "https://cloudflare-eth.com/"
   }
 ```
 
